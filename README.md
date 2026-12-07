@@ -22,7 +22,6 @@ designated address; only hashes and public briefs go on chain.
 
 ---
 
-A local moderation-appeal prototype: author appeal → moderator response → frozen evidence → **manually selected test decision** → restoration or revision → verified local publication.
 
 
 
@@ -35,7 +34,6 @@ A local moderation-appeal prototype: author appeal → moderator response → fr
 
 Endpoints: `GET /api/state`, `POST /api/cases`, `POST /api/cases/:id/respond|freeze|decide|revision|execute`, `GET /api/cases/:id`.
 
-Read [acceptance evidence and gaps](docs/ACCEPTANCE.md) before treating the prototype as production-ready.
 
 ## Contract source
 
