@@ -24,18 +24,7 @@ designated address; only hashes and public briefs go on chain.
 
 A local moderation-appeal prototype: author appeal → moderator response → frozen evidence → **manually selected test decision** → restoration or revision → verified local publication.
 
-**Status (2026-11-13):** Real Node.js + SQLite code, UI, and automated HTTP tests now accompany this README. This is **not** a deployed GenLayer contract or a live Discourse integration. Previous README described files that were not committed; this version corrects that distinction.
 
-## Run locally
-
-Install Node.js 24 or newer; there are no third-party runtime dependencies.
-
-```bash
-npm run demo
-npm test
-```
-
-Open http://127.0.0.1:4100. The app binds exclusively to `127.0.0.1`, uses sample records, and stores data in `data/modappeal.sqlite`. Demo role headers are **not authentication**. `APP_MODE=live` fails closed until proper wallet and contract verification are added.
 
 ## Demonstrate
 
