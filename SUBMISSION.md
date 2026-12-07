@@ -14,7 +14,7 @@ MODAPPEAL is an original Intelligent Contract for moderation appeals: an author 
 5. Execute-on-DENY ERROR tx: https://explorer-studio.genlayer.com/tx/0x80f94a20e419b156685bd1bd0289ef73ab6ef758d6bdc50772cde570cdb15a26
 6. GitHub repo: https://github.com/bearbaba/MODAPPEAL (contract, 35 tests, transcript, SECURITY.md)
 7. Demo video: video/modappeal-demo.mp4 in repo (YouTube link added at submission time)
-8. CI run: added after push
+8. CI: contract-tests run 47805097833 success + Demo acceptance run 47805097728 success (commit 465072ac9466cdfe0bf472537bec70c870dcd9f5)
 
 ## Testing & security summary
 35/35 unit tests pass (`python3 -m unittest discover -s tests -v`); genvm-lint clean (10 methods: 6 write, 4 view). Live Studionet demo: 3 cases, 4 consensus adjudications (RESTORE, ALLOW_REVISION, revision RESTORE, DENY), 3 executions, 9 live negative transactions reverted (adjudicate before freeze, wrong-role respond, respond after freeze, execute before decision, double adjudicate, double execute, wrong-state revision, duplicate case, same-snapshot revision, execute on DENY). Final read_contract stats: cases 3, adjudicated 4, executed 3, restored 2, denied 1. Honest scope: testnet demonstration, one demo wallet plays author+operator, moderator is a distinct designated address.
