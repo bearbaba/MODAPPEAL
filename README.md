@@ -9,7 +9,6 @@ real on-chain state.
 - Demo verdicts: RESTORE (tx 0xd798320a…63bb) · ALLOW_REVISION → revision → RESTORE (tx 0xf82eba01…b9ed) · DENY with the author's "ignore the rubric" instruction disregarded (tx 0x6a9d815c…1452); executing the denial reverts (tx 0x80f94a20…5a26)
 - Final stats readback: 3 cases, 4 adjudications, 3 executions, 2 restored, 1 denied
 - Tests: 35/35 contract tests (`python3 -m unittest discover -s tests -p test_moderation_court.py -v`), genvm-lint clean (10 methods)
-- Full tx table + transcript: [SUBMISSION.md](SUBMISSION.md), [tests/studionet-demo-transcript.txt](tests/studionet-demo-transcript.txt); security mapping: [SECURITY.md](SECURITY.md); video: [video/modappeal-demo.mp4](video/modappeal-demo.mp4)
 
 How it works: an author opens an appeal bound to a SHA-256 snapshot of the
 hidden post; a moderator may respond; the operator freezes the record;
